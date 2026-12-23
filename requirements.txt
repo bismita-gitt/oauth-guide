@@ -1,0 +1,7 @@
+
+streamlit
+requests
+trafilatura
+python-dotenv
+ddgs
+google-genai
