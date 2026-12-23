@@ -1,4 +1,3 @@
-
 """Curated Google Analytics OAuth starter guide."""
 
 GOOGLE_ANALYTICS_GUIDE = {
